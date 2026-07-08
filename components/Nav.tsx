@@ -6,6 +6,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 gsap.registerPlugin(ScrollTrigger);
 
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.gteamx7.nawi';
+const APP_URL = 'https://app.getposx.app/login';
 
 export default function Nav() {
   const navRef = useRef<HTMLElement>(null);
@@ -52,6 +53,9 @@ export default function Nav() {
         <div className="nav-links">
           <a href="#features">Features</a>
           <a href="#community">Community</a>
+          <a href={APP_URL} className="nav-login">
+            Iniciar sesión
+          </a>
           <a href={PLAY_URL} className="nav-cta" target="_blank" rel="noopener noreferrer">
             Download free
           </a>
