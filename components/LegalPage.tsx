@@ -35,8 +35,8 @@ export default function LegalPage({
             Correo: <a href="mailto:gteamx7@gmail.com">gteamx7@gmail.com</a>
             <br />
             WhatsApp:{' '}
-            <a href="https://wa.me/50255753099" target="_blank" rel="noopener noreferrer">
-              +502 5575 3099
+            <a href="https://wa.me/50256492397" target="_blank" rel="noopener noreferrer">
+              +502 5649 2397
             </a>
           </p>
         </section>

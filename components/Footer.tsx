@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="container">
         <p>
-          POS X by La Comuna · Technology accessible to everyone ·{' '}
+          FIADO X, por La Comuna Intl · Technology accessible to everyone ·{' '}
           <a href="mailto:gteamx7@gmail.com">Contact</a> ·{' '}
           <a href="https://wa.me/50256492397" target="_blank" rel="noopener noreferrer">
             WhatsApp
