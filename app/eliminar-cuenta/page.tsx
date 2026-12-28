@@ -37,7 +37,7 @@ export default function EliminarCuentaPage() {
         <ul>
           <li>Todos los clientes, deudas y abonos de esa cuenta.</li>
           <li>El perfil: tus datos de Google y los de tu negocio.</li>
-          <li>El estado guardado de tu plan y la fecha del último respaldo.</li>
+          <li>El estado guardado de tu plan y las fechas del último respaldo y del primer uso.</li>
           <li>La sesión abierta.</li>
         </ul>
         <p>Si en el teléfono hay otra cuenta de FIADO X, sus datos no se tocan.</p>

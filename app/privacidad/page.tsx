@@ -44,8 +44,8 @@ export default function PrivacidadPage() {
             escribís, teléfono, dirección y número fiscal).
           </li>
           <li>
-            <strong>Datos de la app:</strong> estado de tu plan, fecha del último respaldo,
-            preferencias y contadores de uso.
+            <strong>Datos de la app:</strong> estado de tu plan, fechas del primer uso y del
+            último respaldo, preferencias y contadores de uso.
           </li>
         </ul>
         <p>
@@ -65,8 +65,8 @@ export default function PrivacidadPage() {
 
         <h3>Google Analytics para Firebase</h3>
         <p>
-          Recibe eventos de uso: registro, fin de la configuración inicial, apertura de la pantalla
-          de Pro e inicio de una suscripción, con su precio y moneda. Al registrarte también recibe
+          Recibe eventos de uso: registro, inicio y fin de la configuración inicial, apertura de la
+          pantalla de Pro e inicio de una suscripción, con su precio y moneda. Al registrarte también recibe
           el identificador de tu cuenta de Google, así que esos eventos quedan ligados a tu cuenta.
           Además, el servicio recoge por su cuenta el identificador de publicidad del teléfono, un
           identificador de la instalación, el modelo, el sistema, el idioma, la versión de la app y
