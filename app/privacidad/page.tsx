@@ -15,8 +15,8 @@ export default function PrivacidadPage() {
   return (
     <LegalPage title="Política de privacidad de FIADO X" updated="28 de diciembre de 2026">
       <p>
-        FIADO X (antes POS X) es una app de GTEAMX7 para anotar lo que te deben tus clientes. Esta
-        página explica qué datos usa la app, dónde quedan y cómo borrarlos.
+        FIADO X (antes POS X) es una app de GTEAMX7, publicada en Google Play por La Comuna Intl,
+        para anotar lo que te deben tus clientes. Esta página explica qué datos usa la app, dónde quedan y cómo borrarlos.
       </p>
 
       <section>
@@ -65,13 +65,14 @@ export default function PrivacidadPage() {
 
         <h3>Google Analytics para Firebase</h3>
         <p>
-          Recibe eventos de uso: registro, inicio y fin de la configuración inicial, apertura de la
-          pantalla de Pro e inicio de una suscripción, con su precio y moneda. Al registrarte también recibe
-          el identificador de tu cuenta de Google, así que esos eventos quedan ligados a tu cuenta.
-          Además, el servicio recoge por su cuenta el identificador de publicidad del teléfono, un
+          Recibe eventos de uso: registro, inicio y fin de la configuración inicial, cliente creado,
+          deuda creada, abono registrado, recordatorio abierto, respaldo creado, respaldo restaurado,
+          apertura de la pantalla de Pro e inicio de una suscripción, con su precio y moneda. La app no
+          le envía el identificador de tu cuenta de Google, tu nombre ni tu correo. Las versiones
+          anteriores a la 1.4.1 sí le enviaban ese identificador al registrarte. Además, el servicio recoge por su cuenta el identificador de publicidad del teléfono, un
           identificador de la instalación, el modelo, el sistema, el idioma, la versión de la app y
-          una ubicación aproximada. Lo usamos para saber cómo se usa la app. No recibe los nombres,
-          teléfonos ni deudas de tus clientes.
+          una ubicación aproximada. Lo usamos para saber cómo se usa la app. Los eventos no llevan los
+          nombres, teléfonos, montos ni textos de tus clientes y deudas.
         </p>
 
         <h3>Firebase Crashlytics</h3>

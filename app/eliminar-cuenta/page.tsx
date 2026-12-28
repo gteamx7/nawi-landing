@@ -14,8 +14,8 @@ export default function EliminarCuentaPage() {
   return (
     <LegalPage title="Cómo eliminar tu cuenta de FIADO X" updated="28 de diciembre de 2026">
       <p>
-        FIADO X (antes POS X) es una app de GTEAMX7. Podés eliminar tu cuenta y tus datos desde la
-        misma app.
+        FIADO X (antes POS X) es una app de GTEAMX7, publicada en Google Play por La Comuna Intl.
+        Podés eliminar tu cuenta y tus datos desde la misma app.
       </p>
 
       <section>
