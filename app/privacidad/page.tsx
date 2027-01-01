@@ -13,8 +13,7 @@ export const metadata: Metadata = {
 
 export default function PrivacidadPage() {
   return (
-    // PENDIENTE: poner en updated la fecha del día en que se publique.
-    <LegalPage title="Política de privacidad de FIADO X" updated="PENDIENTE (fecha de publicación)">
+    <LegalPage title="Política de privacidad de FIADO X" updated="1 de enero de 2027">
       <p>
         FIADO X (antes POS X) es una app de GTEAMX7, publicada en Google Play por La Comuna Intl,
         para anotar lo que te deben tus clientes. Esta página explica qué datos usa la app, dónde quedan y cómo borrarlos.
@@ -121,8 +120,8 @@ export default function PrivacidadPage() {
           </li>
           <li>
             <strong>Estado de cuenta:</strong> el teléfono y el nombre de tu cliente, sus deudas
-            pendientes con fechas y saldos, el total, el nombre de tu negocio y, si los cargaste, tus
-            datos de pago.
+            pendientes con fechas, saldos y la descripción de cada una, el total, el nombre de tu
+            negocio y, si los cargaste, tus datos de pago.
           </li>
           <li>
             <strong>Mensaje a soporte:</strong> tu nombre y el de tu negocio.
@@ -137,6 +136,16 @@ export default function PrivacidadPage() {
           por WhatsApp, menos el teléfono de tu cliente, y suma el monto de cada deuda y sus abonos con
           la forma de pago. Se abre el menú de compartir del teléfono y vos elegís a quién mandarlo y con qué app. No
           tiene contraseña. En el teléfono queda una copia temporal, que se reemplaza al crear otro.
+        </p>
+      </section>
+
+      <section>
+        <h2>Reportes en PDF y CSV</h2>
+        <p>
+          La app crea los reportes en tu teléfono, sin internet. El PDF y el CSV llevan nombres de tus
+          clientes y montos. El CSV lleva también la descripción de las deudas y las notas de los
+          abonos. Se abre el menú de compartir del teléfono y vos elegís a quién enviarlos. Nosotros no
+          recibimos una copia.
         </p>
       </section>
 

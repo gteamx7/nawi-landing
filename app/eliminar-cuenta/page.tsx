@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function EliminarCuentaPage() {
   return (
-    <LegalPage title="Cómo eliminar tu cuenta de FIADO X" updated="28 de diciembre de 2026">
+    <LegalPage title="Cómo eliminar tu cuenta de FIADO X" updated="1 de enero de 2027">
       <p>
         FIADO X (antes POS X) es una app de GTEAMX7, publicada en Google Play por La Comuna Intl.
         Podés eliminar tu cuenta y tus datos desde la misma app.
@@ -51,8 +51,9 @@ export default function EliminarCuentaPage() {
             Play, en Pagos y suscripciones, para que no se siga cobrando.
           </li>
           <li>
-            <strong>Tus respaldos, archivos para Excel y estados de cuenta en PDF.</strong> Los que
-            guardaste, enviaste o compartiste siguen donde los dejaste. Borralos vos.
+            <strong>Tus respaldos, archivos para Excel, reportes y estados de cuenta.</strong> Los que
+            ya guardaste, enviaste o compartiste fuera de la app no se borran: siguen donde los
+            dejaste. Borralos vos.
           </li>
           <li>
             <strong>Copias temporales y preferencias.</strong> El teléfono puede conservar copias
