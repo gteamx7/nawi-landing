@@ -13,7 +13,8 @@ export const metadata: Metadata = {
 
 export default function PrivacidadPage() {
   return (
-    <LegalPage title="Política de privacidad de FIADO X" updated="28 de diciembre de 2026">
+    // PENDIENTE: poner en updated la fecha del día en que se publique.
+    <LegalPage title="Política de privacidad de FIADO X" updated="PENDIENTE (fecha de publicación)">
       <p>
         FIADO X (antes POS X) es una app de GTEAMX7, publicada en Google Play por La Comuna Intl,
         para anotar lo que te deben tus clientes. Esta página explica qué datos usa la app, dónde quedan y cómo borrarlos.
@@ -23,7 +24,7 @@ export default function PrivacidadPage() {
         <h2>En resumen</h2>
         <ul>
           <li>Tus clientes, deudas y abonos se guardan en tu teléfono. No los enviamos a un servidor nuestro.</li>
-          <li>La app usa servicios de Google y de RevenueCat para el inicio de sesión, las estadísticas de uso, los errores, los avisos y la suscripción.</li>
+          <li>La app usa servicios de Google y de RevenueCat para el inicio de sesión, las estadísticas de uso, los errores, los mensajes que podamos enviarte y la suscripción.</li>
           <li>La app no muestra anuncios y no vendemos tus datos.</li>
         </ul>
       </section>
@@ -32,16 +33,20 @@ export default function PrivacidadPage() {
         <h2>Qué queda en tu teléfono</h2>
         <ul>
           <li>
-            <strong>Tus clientes:</strong> nombre y, si los escribís, teléfono, correo, dirección y
-            número de identificación fiscal.
+            <strong>Tus clientes:</strong> nombre y, si los agregás, teléfono, correo, dirección,
+            número de identificación fiscal y límite de fiado.
           </li>
           <li>
-            <strong>Tus deudas y abonos:</strong> montos, fechas, descripción, forma de pago y notas.
+            <strong>Tus deudas y abonos:</strong> montos, fechas, descripción, forma de pago y notas,
+            y la fecha en que abriste WhatsApp por última vez para cobrar cada deuda. Las deudas y
+            los abonos que anulás no se borran: quedan marcados como anulados. Una deuda corregida
+            queda con los datos nuevos y la fecha de la corrección.
           </li>
           <li>
             <strong>Tu perfil:</strong> los datos de tu cuenta de Google (identificador, nombre, correo
             y dirección de la foto) y los de tu negocio (nombre, país, moneda, idioma y, si los
-            escribís, teléfono, dirección y número fiscal).
+            escribís, teléfono, dirección, número fiscal y datos de pago: banco, número de cuenta y
+            titular).
           </li>
           <li>
             <strong>Datos de la app:</strong> estado de tu plan, fechas del primer uso y del
@@ -80,13 +85,15 @@ export default function PrivacidadPage() {
           Cuando la app falla, recibe el detalle técnico del error, el modelo y estado del teléfono,
           la versión de la app y un identificador de la instalación. Lo usamos para corregir fallos.
           La app no le agrega tu nombre ni tu correo, pero el detalle puede incluir el texto del
-          error.
+          error. Si falla la programación de un aviso de cobros, la app le informa el tipo de error
+          y en qué parte del código ocurrió, sin el texto del aviso ni datos de tus clientes.
         </p>
 
         <h3>Firebase Cloud Messaging</h3>
         <p>
-          Asigna un identificador a la instalación para poder enviarte avisos. Podés no dar el
-          permiso de notificaciones y la app funciona igual.
+          Asigna un identificador a la instalación para poder enviarte mensajes. Los avisos de
+          cobros no pasan por este servicio. Podés no dar el permiso de notificaciones y la app
+          funciona igual.
         </p>
 
         <h3>RevenueCat y Google Play</h3>
@@ -99,10 +106,61 @@ export default function PrivacidadPage() {
 
         <h3>WhatsApp</h3>
         <p>
-          Cuando tocás un recordatorio o escribís a soporte, la app abre WhatsApp con el mensaje ya
-          escrito. Un recordatorio lleva el teléfono y el nombre de tu cliente y lo que debe; un
-          mensaje a soporte lleva tu nombre y el de tu negocio. Nada se envía hasta que vos lo mandás
-          desde WhatsApp.
+          Cuando tocás un recordatorio, un recibo o un estado de cuenta, o escribís a soporte, la
+          app abre WhatsApp con el mensaje ya escrito. Vos elegís a qué cliente. Nada se envía hasta
+          que vos lo mandás desde WhatsApp.
+        </p>
+        <ul>
+          <li>
+            <strong>Recordatorio:</strong> el teléfono y el nombre de tu cliente, lo que debe, la
+            fecha de vencimiento si tiene y, si los cargaste, tus datos de pago.
+          </li>
+          <li>
+            <strong>Recibo:</strong> el teléfono y el nombre de tu cliente, lo que pagó, la fecha, lo
+            que le queda por pagar y el nombre de tu negocio.
+          </li>
+          <li>
+            <strong>Estado de cuenta:</strong> el teléfono y el nombre de tu cliente, sus deudas
+            pendientes con fechas y saldos, el total, el nombre de tu negocio y, si los cargaste, tus
+            datos de pago.
+          </li>
+          <li>
+            <strong>Mensaje a soporte:</strong> tu nombre y el de tu negocio.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Estado de cuenta en PDF</h2>
+        <p>
+          La app crea el archivo en tu teléfono, sin internet. Lleva lo mismo que el estado de cuenta
+          por WhatsApp, menos el teléfono de tu cliente, y suma el monto de cada deuda y sus abonos con
+          la forma de pago. Se abre el menú de compartir del teléfono y vos elegís a quién mandarlo y con qué app. No
+          tiene contraseña. En el teléfono queda una copia temporal, que se reemplaza al crear otro.
+        </p>
+      </section>
+
+      <section>
+        <h2>Contactos, avisos y bloqueo</h2>
+
+        <h3>Contactos</h3>
+        <p>
+          Podés escribir los datos de un cliente o elegirlo de tus contactos. Lo elegís en el
+          selector del teléfono y la app recibe solo el nombre y el número de ese contacto. No pide
+          acceso a tu agenda ni ve los demás.
+        </p>
+
+        <h3>Avisos de cobros</h3>
+        <p>
+          Se programan en tu teléfono, sin pasar por un servidor. Dicen cuántos cobros vencen ese
+          día, cuántos están vencidos o que hace días que no entrás. No llevan nombres ni montos.
+          Los podés apagar en Configuración.
+        </p>
+
+        <h3>Bloqueo de la app</h3>
+        <p>
+          Si lo activás, el que comprueba tu huella, tu cara o tu PIN es el teléfono. La app solo
+          recibe si la comprobación salió bien o no: no ve ni guarda tu huella, tu cara ni tu PIN.
         </p>
       </section>
 
@@ -110,8 +168,10 @@ export default function PrivacidadPage() {
         <h2>El respaldo</h2>
         <p>
           El respaldo es un archivo que creás vos y que guardás o enviás donde elijas. Contiene tus
-          clientes, deudas, abonos y los datos de tu negocio. No tiene contraseña: quien tenga el
-          archivo puede leerlo. Nosotros no recibimos una copia. Los archivos para Excel tampoco
+          clientes con su límite de fiado, tus deudas y abonos, también los anulados y corregidos, la
+          fecha del último cobro, el nombre de los clientes que borraste y los datos de tu negocio,
+          incluida tu cuenta bancaria si la cargaste. No tiene contraseña: quien tenga el archivo
+          puede leerlo. Nosotros no recibimos una copia. Los archivos para Excel tampoco
           tienen contraseña.
         </p>
       </section>
@@ -119,6 +179,11 @@ export default function PrivacidadPage() {
       <section>
         <h2>Cómo borrar tus datos</h2>
         <p>
+          Cuando borrás un cliente, se borran su teléfono, correo, dirección y número fiscal. Quedan su nombre y su límite de fiado, junto con el historial de sus deudas y
+          abonos. Los respaldos que hiciste antes conservan todos sus datos.
+        </p>
+        <p>
+          Para borrar todo, eliminá la cuenta.{' '}
           En la app, entrá a Configuración y tocá Eliminar cuenta. El borrado en el teléfono es
           inmediato. Lo que ya recibieron Google y RevenueCat, y los respaldos que hayas guardado, no
           se borran con ese botón. En{' '}
