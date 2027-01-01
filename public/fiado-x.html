@@ -291,6 +291,15 @@ footer a{padding:10px 0}footer p{flex:1 1 100%}
 <p>FIADO X, de La Comuna Intl. Hecho en Guatemala. No presta dinero ni cobra intereses: solo te ayuda a llevar tus cuentas.</p>
 </div></footer>
 
+<style>
+/* Barra de instalar en el teléfono: aparece solo cuando no hay otro botón de instalar a la vista */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;align-items:center;justify-content:space-between;gap:14px;padding:10px 18px calc(10px + env(safe-area-inset-bottom));background:var(--ink);color:#fff;font-weight:600;font-size:15px;line-height:1.25;transform:translateY(110%);visibility:hidden;transition:transform .22s ease-out,visibility .22s}
+.bar.on{transform:none;visibility:visible}
+.bar .btn{flex:none;min-height:50px;padding:10px 20px;font-size:17px}
+@media(max-width:760px){.bar{display:flex}footer{padding-bottom:110px!important}}
+</style>
+<div class="bar" id="bar"><span>Gratis hasta 10 clientes</span><a class="btn" href="https://play.google.com/store/apps/details?id=com.gteamx7.nawi&amp;referrer=utm_source%3Dsitio%26utm_medium%3Dweb%26utm_campaign%3Dlanding">Instalar gratis</a></div>
+
 <script>
 {
 const $=id=>document.getElementById(id), calm=matchMedia('(prefers-reduced-motion: reduce)');
@@ -299,6 +308,12 @@ const $=id=>document.getElementById(id), calm=matchMedia('(prefers-reduced-motio
   const q=new URLSearchParams(location.search),v=k=>(q.get(k)||'').replace(/[^\w.-]/g,'').slice(0,60),c=v('utm_campaign');
   if(c){const ref=`utm_source=${v('utm_source')||'facebook'}&utm_medium=${v('utm_medium')||'paid'}&utm_campaign=${c}`;
     document.querySelectorAll('a[href*="play.google.com"]').forEach(a=>{a.href='https://play.google.com/store/apps/details?id=com.gteamx7.nawi&referrer='+encodeURIComponent(ref)})}
+}
+
+/* ---------- barra de instalar: se esconde si ya se ve otro botón de instalar ---------- */
+{
+  const bar=$('bar'),on=new Set(),io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?on.add(e.target):on.delete(e.target));bar.classList.toggle('on',!on.size)},{threshold:.6});
+  document.querySelectorAll('a[href*="play.google.com"]').forEach(a=>{if(!bar.contains(a))io.observe(a)});
 }
 
 /* ---------- 1. El cuaderno se rompe como vidrio ---------- */
