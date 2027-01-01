@@ -51,8 +51,8 @@ export default function EliminarCuentaPage() {
             Play, en Pagos y suscripciones, para que no se siga cobrando.
           </li>
           <li>
-            <strong>Tus respaldos y archivos para Excel.</strong> Los que guardaste o enviaste siguen
-            donde los dejaste. Borralos vos.
+            <strong>Tus respaldos, archivos para Excel y estados de cuenta en PDF.</strong> Los que
+            guardaste, enviaste o compartiste siguen donde los dejaste. Borralos vos.
           </li>
           <li>
             <strong>Copias temporales y preferencias.</strong> El teléfono puede conservar copias

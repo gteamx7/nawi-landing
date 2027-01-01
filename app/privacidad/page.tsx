@@ -44,8 +44,8 @@ export default function PrivacidadPage() {
           </li>
           <li>
             <strong>Tu perfil:</strong> los datos de tu cuenta de Google (identificador, nombre, correo
-            y dirección de la foto) y los de tu negocio (nombre, país, moneda, idioma y, si los
-            escribís, teléfono, dirección, número fiscal y datos de pago: banco, número de cuenta y
+            y dirección de la foto) y los de tu negocio (nombre, tipo de negocio, país, moneda,
+            idioma y, si los escribís, teléfono, dirección, número fiscal y datos de pago: banco, número de cuenta y
             titular).
           </li>
           <li>
